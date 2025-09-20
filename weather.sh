@@ -11,7 +11,7 @@
 ########################################################
 
 UNITY="c"
-API_KEY="d7e325cdb9d2459c7826a1bcb0dd3b2b"
+API_KEY=""
 CITY="Banjar Baru"
 COUNTRY="id"
 
